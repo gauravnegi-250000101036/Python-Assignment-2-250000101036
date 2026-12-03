@@ -1,0 +1,9 @@
+# Assignment No. 2
+# Question No. 35
+# Python Programming Assignment - B.Tech CSE (2nd Year)
+
+# Print the multiplication table of a given number
+number = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(number, "x", i, "=", number * i)

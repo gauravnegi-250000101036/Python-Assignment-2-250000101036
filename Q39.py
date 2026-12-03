@@ -1,0 +1,20 @@
+# Assignment No. 2
+# Question No. 39
+# Python Programming Assignment - B.Tech CSE (2nd Year)
+
+# Check whether a number is prime using a loop
+number = int(input("Enter an integer: "))
+
+if number < 2:
+    print("The number is not prime.")
+else:
+    is_prime = True
+    for i in range(2, int(number ** 0.5) + 1):
+        if number % i == 0:
+            is_prime = False
+            break
+
+    if is_prime:
+        print("The number is prime.")
+    else:
+        print("The number is not prime.")
